@@ -20,6 +20,7 @@
       {
         "group": "Articles",
         "pages": [
+          "articles/2026-11-29-how-to-build-saas-billing-control-with-a-virtual-card-for-subscriptions",
           "articles/2026-11-29-how-an-ai-backlink-tool-turns-expert-articles-into-crawlable-placements",
           "articles/2026-11-29-how-to-use-virtual-card-recurring-payments-without-failed-charges",
           "articles/2026-11-28-manual-outreach-vs-automated-link-building-software-which-scales-safely",
@@ -78,8 +79,7 @@
           "articles/2026-11-15-how-a-virtual-card-decline-fix-protects-recurring-payments",
           "articles/2026-11-15-how-to-build-reliable-licensing-into-a-saas-link-building-platform",
           "articles/2026-11-15-how-to-control-virtual-card-recurring-payments-and-stop-hidden-overcharges",
-          "articles/2026-11-14-how-to-use-indexnow-link-building-for-faster-safer-indexing",
-          "articles/2026-11-14-how-to-make-a-card-on-file-virtual-card-reliable-for-recurring-billing"
+          "articles/2026-11-14-how-to-use-indexnow-link-building-for-faster-safer-indexing"
         ]
       }
     ],
