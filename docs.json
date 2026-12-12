@@ -20,6 +20,7 @@
       {
         "group": "Articles",
         "pages": [
+          "articles/2026-12-12-how-an-anonymous-vcc-really-protects-privacy-and-where-it-cannot",
           "articles/2026-12-12-how-white-label-link-building-software-makes-team-seats-easier-to-scale",
           "articles/2026-12-12-how-teams-can-use-no-kyc-virtual-credit-cards-without-creating-compliance-risk",
           "articles/2026-12-11-how-to-build-better-daily-route-catalogs-with-a-link-building-automation-tool",
@@ -78,8 +79,7 @@
           "articles/2026-11-28-how-to-use-ai-link-building-software-without-losing-quality",
           "articles/2026-11-28-how-to-use-a-reloadable-vcc-for-predictable-business-spending",
           "articles/2026-11-27-how-to-build-an-end-to-end-workflow-for-publish-once-land-links",
-          "articles/2026-11-27-a-90-day-rollout-plan-for-agencies-using-business-virtual-cards",
-          "articles/2026-11-27-your-first-week-with-a-link-building-tool-for-freelancers-a-practical-checklist"
+          "articles/2026-11-27-a-90-day-rollout-plan-for-agencies-using-business-virtual-cards"
         ]
       }
     ],
